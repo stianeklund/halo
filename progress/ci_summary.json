@@ -1,52 +1,52 @@
 {
-  "generated": "2026-11-29T04:28:45.820557+00:00",
+  "generated": "2026-11-30T05:00:18.800824+00:00",
   "ci_runs": {
     "available": true,
     "total": 60,
-    "last_run_time": "2026-11-29T04:26:44Z",
+    "last_run_time": "2026-11-30T04:58:09Z",
     "last_commit": "9ccec0f4",
     "workflows": [
       {
         "name": "Progress Report",
         "conclusion": "",
-        "created_at": "2026-11-29T04:26:44Z",
+        "created_at": "2026-11-30T04:58:09Z",
         "head_sha": "9ccec0f4",
-        "url": "https://github.com/stianeklund/halo/actions/runs/46224821751"
+        "url": "https://github.com/stianeklund/halo/actions/runs/46356529363"
       },
       {
         "name": "Equivalence Tests",
         "conclusion": "failure",
-        "created_at": "2026-11-29T04:21:28Z",
+        "created_at": "2026-11-30T04:53:31Z",
         "head_sha": "9ccec0f4",
-        "url": "https://github.com/stianeklund/halo/actions/runs/46224442887"
-      },
-      {
-        "name": "Runtime Oracle Tests",
-        "conclusion": "success",
-        "created_at": "2026-11-28T12:38:15Z",
-        "head_sha": "9ccec0f4",
-        "url": "https://github.com/stianeklund/halo/actions/runs/46145651607"
-      },
-      {
-        "name": "Audit Gates",
-        "conclusion": "failure",
-        "created_at": "2026-11-28T11:15:39Z",
-        "head_sha": "9ccec0f4",
-        "url": "https://github.com/stianeklund/halo/actions/runs/46139033524"
-      },
-      {
-        "name": "pages-build-deployment",
-        "conclusion": "success",
-        "created_at": "2026-11-28T05:27:45Z",
-        "head_sha": "6c4d9770",
-        "url": "https://github.com/stianeklund/halo/actions/runs/46112211789"
+        "url": "https://github.com/stianeklund/halo/actions/runs/46356075223"
       },
       {
         "name": "Compiler Profile Calibration",
         "conclusion": "failure",
-        "created_at": "2026-11-22T13:49:53Z",
+        "created_at": "2026-11-29T14:48:57Z",
         "head_sha": "9ccec0f4",
-        "url": "https://github.com/stianeklund/halo/actions/runs/45029536829"
+        "url": "https://github.com/stianeklund/halo/actions/runs/46274897015"
+      },
+      {
+        "name": "Runtime Oracle Tests",
+        "conclusion": "success",
+        "created_at": "2026-11-29T12:52:56Z",
+        "head_sha": "9ccec0f4",
+        "url": "https://github.com/stianeklund/halo/actions/runs/46264557607"
+      },
+      {
+        "name": "Audit Gates",
+        "conclusion": "failure",
+        "created_at": "2026-11-29T11:23:51Z",
+        "head_sha": "9ccec0f4",
+        "url": "https://github.com/stianeklund/halo/actions/runs/46257036076"
+      },
+      {
+        "name": "pages-build-deployment",
+        "conclusion": "success",
+        "created_at": "2026-11-29T04:29:48Z",
+        "head_sha": "59b1c107",
+        "url": "https://github.com/stianeklund/halo/actions/runs/46225041000"
       },
       {
         "name": "Provenance Artifact Guard",
@@ -54,30 +54,16 @@
         "created_at": "2026-11-19T09:45:08Z",
         "head_sha": "9ccec0f4",
         "url": "https://github.com/stianeklund/halo/actions/runs/44499280499"
-      },
-      {
-        "name": ".github/workflows/main.yml",
-        "conclusion": "failure",
-        "created_at": "2026-11-19T09:45:08Z",
-        "head_sha": "9ccec0f4",
-        "url": "https://github.com/stianeklund/halo/actions/runs/44499280427"
-      },
-      {
-        "name": "Snapshot Verification",
-        "conclusion": "success",
-        "created_at": "2026-11-19T09:45:08Z",
-        "head_sha": "9ccec0f4",
-        "url": "https://github.com/stianeklund/halo/actions/runs/44499280242"
       }
     ]
   },
   "equivalence": {
-    "tested": 1741,
-    "classified": 8069,
-    "high_confidence": 644,
-    "moderate_confidence": 696,
-    "weak_coverage": 256,
-    "avg_coverage": 65.7
+    "tested": 1853,
+    "classified": 8070,
+    "high_confidence": 666,
+    "moderate_confidence": 776,
+    "weak_coverage": 264,
+    "avg_coverage": 65.9
   },
   "snapshot": {
     "total": 20,
