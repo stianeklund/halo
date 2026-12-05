@@ -1,24 +1,31 @@
 {
-  "generated": "2026-12-04T12:01:50.405354+00:00",
+  "generated": "2026-12-05T05:07:48.943029+00:00",
   "ci_runs": {
     "available": true,
     "total": 60,
-    "last_run_time": "2026-12-04T11:59:35Z",
+    "last_run_time": "2026-12-05T05:05:46Z",
     "last_commit": "9ccec0f4",
     "workflows": [
       {
         "name": "Progress Report",
         "conclusion": "",
-        "created_at": "2026-12-04T11:59:35Z",
+        "created_at": "2026-12-05T05:05:46Z",
         "head_sha": "9ccec0f4",
-        "url": "https://github.com/stianeklund/halo/actions/runs/47330109618"
+        "url": "https://github.com/stianeklund/halo/actions/runs/47482039865"
       },
       {
         "name": "Equivalence Tests",
         "conclusion": "failure",
-        "created_at": "2026-12-04T11:53:59Z",
+        "created_at": "2026-12-05T04:59:08Z",
         "head_sha": "9ccec0f4",
-        "url": "https://github.com/stianeklund/halo/actions/runs/47329313940"
+        "url": "https://github.com/stianeklund/halo/actions/runs/47481441591"
+      },
+      {
+        "name": "pages-build-deployment",
+        "conclusion": "success",
+        "created_at": "2026-12-04T12:02:58Z",
+        "head_sha": "8a5cf7d0",
+        "url": "https://github.com/stianeklund/halo/actions/runs/47330637112"
       },
       {
         "name": "Runtime Oracle Tests",
@@ -35,13 +42,6 @@
         "url": "https://github.com/stianeklund/halo/actions/runs/47262048918"
       },
       {
-        "name": "pages-build-deployment",
-        "conclusion": "success",
-        "created_at": "2026-12-03T22:48:18Z",
-        "head_sha": "a8aeb5c8",
-        "url": "https://github.com/stianeklund/halo/actions/runs/47221168139"
-      },
-      {
         "name": "Compiler Profile Calibration",
         "conclusion": "failure",
         "created_at": "2026-11-29T14:48:57Z",
@@ -51,12 +51,12 @@
     ]
   },
   "equivalence": {
-    "tested": 2076,
-    "classified": 8085,
-    "high_confidence": 681,
-    "moderate_confidence": 976,
-    "weak_coverage": 266,
-    "avg_coverage": 67.0
+    "tested": 2180,
+    "classified": 8087,
+    "high_confidence": 719,
+    "moderate_confidence": 1022,
+    "weak_coverage": 277,
+    "avg_coverage": 66.7
   },
   "snapshot": {
     "total": 20,
