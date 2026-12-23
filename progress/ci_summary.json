@@ -1,45 +1,45 @@
 {
-  "generated": "2026-12-22T04:54:38.057963+00:00",
+  "generated": "2026-12-23T04:06:15.151855+00:00",
   "ci_runs": {
     "available": true,
     "total": 60,
-    "last_run_time": "2026-12-22T04:52:30Z",
+    "last_run_time": "2026-12-23T04:04:04Z",
     "last_commit": "9ccec0f4",
     "workflows": [
       {
         "name": "Progress Report",
         "conclusion": "",
-        "created_at": "2026-12-22T04:52:30Z",
+        "created_at": "2026-12-23T04:04:04Z",
         "head_sha": "9ccec0f4",
-        "url": "https://github.com/stianeklund/halo/actions/runs/50975837282"
+        "url": "https://github.com/stianeklund/halo/actions/runs/51243416007"
       },
       {
         "name": "Equivalence Tests",
         "conclusion": "failure",
-        "created_at": "2026-12-22T04:41:59Z",
+        "created_at": "2026-12-23T03:53:33Z",
         "head_sha": "9ccec0f4",
-        "url": "https://github.com/stianeklund/halo/actions/runs/50974286720"
+        "url": "https://github.com/stianeklund/halo/actions/runs/51241814955"
       },
       {
         "name": "Runtime Oracle Tests",
         "conclusion": "success",
-        "created_at": "2026-12-21T11:27:08Z",
+        "created_at": "2026-12-22T10:57:03Z",
         "head_sha": "9ccec0f4",
-        "url": "https://github.com/stianeklund/halo/actions/runs/50790414658"
+        "url": "https://github.com/stianeklund/halo/actions/runs/51039778394"
       },
       {
         "name": "Audit Gates",
         "conclusion": "failure",
-        "created_at": "2026-12-21T09:59:17Z",
+        "created_at": "2026-12-22T09:46:14Z",
         "head_sha": "9ccec0f4",
-        "url": "https://github.com/stianeklund/halo/actions/runs/50775438183"
+        "url": "https://github.com/stianeklund/halo/actions/runs/51025860887"
       },
       {
         "name": "pages-build-deployment",
         "conclusion": "success",
-        "created_at": "2026-12-21T03:10:33Z",
-        "head_sha": "87fae53a",
-        "url": "https://github.com/stianeklund/halo/actions/runs/50719285667"
+        "created_at": "2026-12-22T04:55:35Z",
+        "head_sha": "57655c9b",
+        "url": "https://github.com/stianeklund/halo/actions/runs/50976290999"
       },
       {
         "name": "Compiler Profile Calibration",
@@ -51,12 +51,12 @@
     ]
   },
   "equivalence": {
-    "tested": 3621,
-    "classified": 8116,
-    "high_confidence": 1207,
-    "moderate_confidence": 1766,
-    "weak_coverage": 379,
-    "avg_coverage": 69.3
+    "tested": 3693,
+    "classified": 8120,
+    "high_confidence": 1223,
+    "moderate_confidence": 1815,
+    "weak_coverage": 385,
+    "avg_coverage": 69.4
   },
   "snapshot": {
     "total": 20,
