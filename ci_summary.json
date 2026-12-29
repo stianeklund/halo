@@ -1,24 +1,45 @@
 {
-  "generated": "2026-12-28T03:58:09.248519+00:00",
+  "generated": "2026-12-29T05:22:31.433473+00:00",
   "ci_runs": {
     "available": true,
     "total": 60,
-    "last_run_time": "2026-12-28T03:55:59Z",
+    "last_run_time": "2026-12-29T05:20:18Z",
     "last_commit": "9ccec0f4",
     "workflows": [
       {
         "name": "Progress Report",
         "conclusion": "",
-        "created_at": "2026-12-28T03:55:59Z",
+        "created_at": "2026-12-29T05:20:18Z",
         "head_sha": "9ccec0f4",
-        "url": "https://github.com/stianeklund/halo/actions/runs/52220417830"
+        "url": "https://github.com/stianeklund/halo/actions/runs/52455613308"
       },
       {
         "name": "Equivalence Tests",
         "conclusion": "failure",
-        "created_at": "2026-12-28T03:44:33Z",
+        "created_at": "2026-12-29T05:08:49Z",
         "head_sha": "9ccec0f4",
-        "url": "https://github.com/stianeklund/halo/actions/runs/52219072842"
+        "url": "https://github.com/stianeklund/halo/actions/runs/52454118691"
+      },
+      {
+        "name": "Runtime Oracle Tests",
+        "conclusion": "success",
+        "created_at": "2026-12-28T12:44:20Z",
+        "head_sha": "9ccec0f4",
+        "url": "https://github.com/stianeklund/halo/actions/runs/52297602326"
+      },
+      {
+        "name": "Audit Gates",
+        "conclusion": "cancelled",
+        "created_at": "2026-12-28T10:45:02Z",
+        "head_sha": "9ccec0f4",
+        "url": "https://github.com/stianeklund/halo/actions/runs/52278563674"
+      },
+      {
+        "name": "pages-build-deployment",
+        "conclusion": "success",
+        "created_at": "2026-12-28T03:59:08Z",
+        "head_sha": "6a0c1f99",
+        "url": "https://github.com/stianeklund/halo/actions/runs/52220764494"
       },
       {
         "name": "Compiler Profile Calibration",
@@ -26,37 +47,16 @@
         "created_at": "2026-12-27T12:25:00Z",
         "head_sha": "9ccec0f4",
         "url": "https://github.com/stianeklund/halo/actions/runs/52108143907"
-      },
-      {
-        "name": "Runtime Oracle Tests",
-        "conclusion": "success",
-        "created_at": "2026-12-27T10:54:56Z",
-        "head_sha": "9ccec0f4",
-        "url": "https://github.com/stianeklund/halo/actions/runs/52097916313"
-      },
-      {
-        "name": "Audit Gates",
-        "conclusion": "failure",
-        "created_at": "2026-12-27T09:44:39Z",
-        "head_sha": "9ccec0f4",
-        "url": "https://github.com/stianeklund/halo/actions/runs/52089976716"
-      },
-      {
-        "name": "pages-build-deployment",
-        "conclusion": "success",
-        "created_at": "2026-12-27T03:26:33Z",
-        "head_sha": "c1121381",
-        "url": "https://github.com/stianeklund/halo/actions/runs/52050498519"
       }
     ]
   },
   "equivalence": {
-    "tested": 4014,
-    "classified": 8126,
-    "high_confidence": 1389,
-    "moderate_confidence": 1923,
-    "weak_coverage": 413,
-    "avg_coverage": 69.8
+    "tested": 4076,
+    "classified": 8127,
+    "high_confidence": 1403,
+    "moderate_confidence": 1961,
+    "weak_coverage": 420,
+    "avg_coverage": 69.7
   },
   "snapshot": {
     "total": 20,
